@@ -6,4 +6,4 @@
 
 **Erklärung Der Config**: https://github.com/Flummi24/RP-Bot/wiki/Config-Erkl%C3%A4rungen
 
-**Weitere Informationen:**: https://github.com/Flummi24/RP-Bot/wiki/Nutztliches-Und-Weitere-Infos
+**Nützliches:**: https://github.com/Flummi24/RP-Bot/wiki/N%C3%BCtzliches
