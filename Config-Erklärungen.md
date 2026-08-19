@@ -45,7 +45,9 @@ Mit diesem Feature können Teamwarn funktionen Verwendet werden `/teamwarn`
 Utils sind Generelle Commands mit denen Nachrichten als Bot gesendet werden können, aber auch container und Embeds
 
 **`/say`**: Sendet eine nachricht Als Bot
+
 **`/embed`**: Sende ein Embed
+
 **`/container`**: Sende ein Container
 
 ***
