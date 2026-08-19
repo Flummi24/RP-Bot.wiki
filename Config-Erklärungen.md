@@ -61,3 +61,6 @@ Utils sind Generelle Commands mit denen Nachrichten als Bot gesendet werden kön
 ***
 
 Logt **Alle Nachrichten** und **Commands** vom Bot
+
+
+**Bei Fragen** `Discord: @Flummi_24`
