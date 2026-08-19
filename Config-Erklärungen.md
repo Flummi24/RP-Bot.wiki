@@ -28,9 +28,9 @@
 
 **Group-id**: Die ID Der Roblox Gruppe
 
-**admin-role** (1-255) Der Rank der Rolle, die Alle Leute Enthält die Admin Rechte Haben
+**admin-role**: Die ID der Rolle, die Alle Leute Enthält die Admin Rechte Haben.  **WICHTIG: ID NICHT Rank**
 
-**no_right_rolle**: (1-255) Der Rank der Rolle, die Alle Leute Enthält die im Team sind, aber Keine Ingame Rechte haben
+**no_right_rolle**: Die ID der Rolle, die Alle Leute Enthält die im Team sind, aber Keine Ingame Rechte haben.  **WICHTIG: ID NICHT Rank**
 
 ***
 **Teamwarns**
