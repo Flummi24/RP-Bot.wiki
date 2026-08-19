@@ -6,7 +6,7 @@ npm install
 ```
 
 
-** Bot Starten**
+**Bot Starten**
 ```
 node main.js
 ```
