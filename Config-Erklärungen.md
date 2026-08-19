@@ -56,6 +56,12 @@ Utils sind Generelle Commands mit denen Nachrichten als Bot gesendet werden kön
 
 **Personalausweis** Funktionen `/personalausweis`
 
+**Führerschein** Funktionen `/führerschein`
+
+**Waffenschein** Funktionen `/waffenschein`
+
+**Häuser** Funktionen `/häuser`
+
 **Änderung des Bildes** das Hintergrund Bild Befindet sich in `/features/personal/background.png` Einfach das bild mit einer Anderen **PNG** Austauschen und Wieder Genau so nennen
 
 ***
