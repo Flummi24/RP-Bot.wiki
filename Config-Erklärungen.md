@@ -19,3 +19,31 @@
 ```
 ["channel1-id", "channel2-id", "channel3-id"]
 ```
+
+**Format**: Ändert das Aussehens der Online Liste
+
+**Game-id**: Damit Der Bot weis, welche Server ID der vom RP Server ist, muss diese Gesetzt werden. Dafür einfach `/setgameid username:` ausführen. **Wichtig**: Der User muss **auf dem RP Server sein**
+
+**Cookie**: Roblox Account Cookie für den Roblox Account, der Zugriff auf die Roblox Gruppe hat
+
+**Group-id**: Die ID Der Roblox Gruppe
+
+**admin-role** (1-255) Der Rank der Rolle, die Alle Leute Enthält die Admin Rechte Haben
+
+**no_right_rolle**: (1-255) Der Rank der Rolle, die Alle Leute Enthält die im Team sind, aber Keine Ingame Rechte haben
+
+***
+**Teamwarns**
+***
+
+Mit diesem Feature können Teamwarn funktionen Verwendet werden `/teamwarn`
+
+***
+**Utils**
+***
+
+Utils sind Generelle Commands mit denen Nachrichten als Bot gesendet werden können, aber auch container und Embeds
+
+**`/say`**: Sendet eine nachricht Als Bot
+**`/embed`**: Sende ein Embed
+**`/container`**: Sende ein Container
