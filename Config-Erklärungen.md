@@ -47,3 +47,17 @@ Utils sind Generelle Commands mit denen Nachrichten als Bot gesendet werden kön
 **`/say`**: Sendet eine nachricht Als Bot
 **`/embed`**: Sende ein Embed
 **`/container`**: Sende ein Container
+
+***
+**Personal**
+***
+
+**Personalausweis** Funktionen `/personalausweis`
+
+**Änderung des Bildes** das Hintergrund Bild Befindet sich in `/features/personal/background.png` Einfach das bild mit einer Anderen **PNG** Austauschen und Wieder Genau so nennen
+
+***
+**Logging**
+***
+
+Logt **Alle Nachrichten** und **Commands** vom Bot
