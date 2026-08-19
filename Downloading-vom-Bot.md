@@ -5,5 +5,8 @@ git clone https://github.com/Flummi24/RP-Bot.git
 ```
 
 ```text
-node main.js
-```
+cd RP-Bot
+``
+
+# Ohne Git
+**Download URL**: 
